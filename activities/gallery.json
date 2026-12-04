@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "2026-12-04-cop31-un-climate-change-conference-day-2-e75293",
+      "event": "COP31 – UN Climate Change Conference, Day 2",
+      "date": "2026-11-10",
+      "caption": "Day two at the UN Climate Change Conference in Antalya, Türkiye, joining the global conversation on climate action under the conference's call for Dialogue, Consensus and Action.",
+      "src": "images/2026-12-04-cop31-un-climate-change-conference-day-2-e75293.webp",
+      "srcSmall": "images/2026-12-04-cop31-un-climate-change-conference-day-2-e75293-sm.webp",
+      "width": 1920,
+      "height": 1339,
+      "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACwBACdASoYABEAPu1mqE2ppaQiMBgMATAdiWoAqPQQ5uoJy7WVMW5/Y0WNQYbAAP7gzc+RzQA4prM3207YWkqKAlDaaymXc+1x4OULioi8ezqorZ7L8ugB6VdjsXFMErBGhzV/QhRN3YN3Ta+J7vh/WS2WLdXnycSyf+QhJQAAAA==",
+      "issue": null,
+      "added": "2026-12-04T20:57:10.319Z"
+    },
+    {
       "id": "2026-12-04-hands-on-workshop-8a816c",
       "event": "Hands-on workshop",
       "date": "2023-07-22",
@@ -53,5 +66,5 @@
       "added": "2026-12-04T20:38:44.022Z"
     }
   ],
-  "updated": "2026-12-04T20:38:45.981Z"
+  "updated": "2026-12-04T20:57:10.335Z"
 }
