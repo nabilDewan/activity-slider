@@ -217,8 +217,13 @@ export async function addFromIssue(issue, { token, downloader = download, pagesU
   const urls = extractImageUrls(form.photos || issue.body || "").slice(0, MAX_PHOTOS);
   if (!urls.length) throw new Error("I couldn't find a photo. Drag the image into the **Photo** box so it shows as an image.");
 
-  const typedDate = parseDate(form.date);
-  if (form.date && !typedDate) throw new Error(`I couldn't read the date "${form.date}". Use a format like 2026-12-04 or 04/12/2026.`);
+  // A single date, or a range such as "27/06/2026 to 02/07/2026" or "2026-11-09 – 2026-11-20"
+  const [startText, endText = ""] = form.date.split(/\s+(?:to|–|—|-)\s+/i);
+  const typedDate = parseDate(startText || "");
+  const typedEnd = parseDate(endText);
+  if (form.date && (!typedDate || (endText && !typedEnd))) {
+    throw new Error(`I couldn't read the date "${form.date}". Use a format like 2026-12-04, 04/12/2026, or a range like 27/06/2026 to 02/07/2026.`);
+  }
 
   const data = await readGallery();
   const added = [];
@@ -228,7 +233,7 @@ export async function addFromIssue(issue, { token, downloader = download, pagesU
     const img = await processImage(buf, id);
     const date = typedDate || img.takenOn || (issue.created_at || new Date().toISOString()).slice(0, 10);
     const item = {
-      id, event, date, caption,
+      id, event, date, ...(typedDate && typedEnd > typedDate ? { dateEnd: typedEnd } : {}), caption,
       src: img.src, srcSmall: img.srcSmall, width: img.width, height: img.height, blur: img.blur,
       issue: issue.number ?? null,
       added: new Date(Date.now() + i).toISOString(),

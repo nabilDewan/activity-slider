@@ -310,8 +310,24 @@
     const state = document.getElementById("state");
     const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    const dateFmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-    const formatDate = (iso) => { const d = new Date(iso + "T00:00:00Z"); return isNaN(d) ? "" : dateFmt.format(d); };
+    // Dates: "date" (YYYY-MM-DD) is used for ordering. Optional "dateEnd" shows a range,
+    // "datePrecision": "month" shows only month + year, and "dateLabel" overrides the text entirely.
+    const parts = (iso) => {
+      const d = new Date(iso + "T00:00:00Z");
+      if (isNaN(d)) return null;
+      return { day: d.getUTCDate(), month: d.toLocaleString("en-GB", { month: "long", timeZone: "UTC" }), year: d.getUTCFullYear() };
+    };
+    const formatWhen = (item) => {
+      if (item.dateLabel) return item.dateLabel;
+      const a = parts(item.date);
+      if (!a) return "";
+      if (item.datePrecision === "month") return `${a.month} ${a.year}`;
+      const b = item.dateEnd && item.dateEnd !== item.date ? parts(item.dateEnd) : null;
+      if (!b) return `${a.day} ${a.month} ${a.year}`;
+      if (a.year !== b.year) return `${a.day} ${a.month} ${a.year} – ${b.day} ${b.month} ${b.year}`;
+      if (a.month !== b.month) return `${a.day} ${a.month} – ${b.day} ${b.month} ${b.year}`;
+      return `${a.day}–${b.day} ${a.month} ${a.year}`;
+    };
 
     // "Optimal" time per slide: ~4 s to take in the photo, plus normal reading speed
     // (~230 words/min) for the headline and caption, kept between 5 and 14 seconds.
@@ -373,7 +389,7 @@
           const date = el("time", "slide__date");
           date.dateTime = item.date;
           date.innerHTML = CAL;
-          date.append(formatDate(item.date));
+          date.append(formatWhen(item));
           info.append(date);
         }
         info.append(el("h2", "slide__event", item.event));
