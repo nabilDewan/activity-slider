@@ -15,15 +15,15 @@
       "added": "2026-12-04T21:33:49.103Z"
     },
     {
-      "id": "2026-09-17-hi-act-workshop-the-role-of-hydrogen-in-",
+      "id": "2026-09-17-hi-act-workshop-v2",
       "event": "HI-ACT Workshop: The Role of Hydrogen in National & Regional Energy Planning",
       "date": "2026-09-17",
       "caption": "NAIC, University of Warwick · Moderated the Generation, Storage & Hydrogen Initiatives session and presented our Hydrogen Supply Chain Readiness Model and dashboard.",
-      "src": "images/2026-09-17-hi-act-workshop-the-role-of-hydrogen-in-.webp",
-      "srcSmall": "images/2026-09-17-hi-act-workshop-the-role-of-hydrogen-in--sm.webp",
-      "width": 518,
-      "height": 306,
-      "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoYAA4APu1iqU2ppaOiMAgBMB2JQBOmUABqPGwf7KxuIGEWwAD+oUbEYR5ifbyTwFwCDVOwSeVy7Mb/gEvK9pprrfjVMWsuU0W/cenv2RTgUo8k6HcDwPZKIaJO12OxuDV3JtSM0zW6Rt13fyRDGhkVjI3ewpSFCHAAAA==",
+      "src": "images/2026-09-17-hi-act-workshop-v2.webp",
+      "srcSmall": "images/2026-09-17-hi-act-workshop-v2-sm.webp",
+      "width": 995,
+      "height": 592,
+      "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADwAwCdASoYAA4APu1iqU2ppaQiMAgBMB2JQBOkERhQVcVYwLjd7LpAAP677BF58piJAKVFoA+zXSbaeyrRZNLSF2ao7ZzIcXmlD/OsEQJaKDKOfXpasIvlNXCgFgec0wCSSlt17mzGt7yv05SotHNd74owVa2nzTrwDOIBMAA=",
       "issue": null,
       "added": "2026-12-04T21:33:49.169Z"
     },
@@ -32,7 +32,7 @@
       "event": "EurOMA 2026 Conference",
       "date": "2026-06-27",
       "dateEnd": "2026-07-02",
-      "caption": "Vienna, Austria · My first international conference as a PhD researcher, presenting \"Assessing the Hydrogen Supply Chain Capabilities and Availability\".",
+      "caption": "Vienna, Austria · My first international conference as a PhD researcher, hosted at WU Vienna University of Economics and Business.",
       "src": "images/2026-06-27-euroma-2026-conference.webp",
       "srcSmall": "images/2026-06-27-euroma-2026-conference-sm.webp",
       "width": 800,
@@ -40,6 +40,20 @@
       "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACQBQCdASoRABgAPu1mqk8ppaOiKA1RMB2JZgCdMzLn2IBz/4BCYvTluOJfLm8WwW4DEVW0AADWWm5IjwkF8EWT69YLc087vvPqJHdThAoLedsnuNvFXVAmAFdiPVTQgO2svAujTBnklMSIUnYzjrdT07xENxkMIkwnQ1AX7Tfen5Jbl76vemH2yQ3UmfrSaQ5C9br4LwIttV1z5Jb3UAAA",
       "issue": null,
       "added": "2026-12-04T21:33:49.415Z"
+    },
+    {
+      "id": "2026-06-27-euroma-2026-presenting",
+      "event": "EurOMA 2026 Conference",
+      "date": "2026-06-27",
+      "dateEnd": "2026-07-02",
+      "caption": "Presenting \"Assessing the Hydrogen Supply Chain Capabilities and Availability\", part of the HI-ACT project, in the Supply Chain Risk Management and Resilience session.",
+      "src": "images/2026-06-27-euroma-2026-presenting.webp",
+      "srcSmall": "images/2026-06-27-euroma-2026-presenting-sm.webp",
+      "width": 1019,
+      "height": 254,
+      "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAAYAPu1iqU2ppaOiMAgBMB2JaQAAV9HkrbdUEtoAAPYbHqyo4eAATKhnPRCYf73bgYHx4fcohUjMr+cWso0a+qQdGK6AAAA=",
+      "issue": null,
+      "added": "2026-12-04T21:33:49.414Z"
     },
     {
       "id": "2026-03-10-hydrogen-uk-conference-awards-2026",
@@ -54,6 +68,20 @@
       "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JQBdg7wAPv7/KzuPfgkRsFYAAzE+bs6QCzQ0T07kA62q0QIpB08f1Z1lYt3nXwsTLrngdhoJQMFIaHZO6XrLaaa2slC9H599aGVnmB4/470Bqxfvfs2SN6pBE0G9Hgjm46YdrrduD8IB0KbRAAA==",
       "issue": null,
       "added": "2026-12-04T21:33:49.644Z"
+    },
+    {
+      "id": "2026-03-10-hydrogen-uk-lego-car",
+      "event": "Hydrogen UK Conference & Awards 2026",
+      "date": "2026-03-10",
+      "dateEnd": "2026-03-11",
+      "caption": "Building a hydrogen-powered Lego car at the Hydrogen Challenge stand, which travelled 17 metres on just 10 ml of hydrogen.",
+      "src": "images/2026-03-10-hydrogen-uk-lego-car.webp",
+      "srcSmall": "images/2026-03-10-hydrogen-uk-lego-car-sm.webp",
+      "width": 800,
+      "height": 1067,
+      "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBQCdASoSABgAPu1qrVCppaQiqAqpMB2JQAqhoFL1WUJrQTDDMiPhWKukmLxVoMQAAP7Wc/1RgUcbjF66QWcxKdYdQ3c91lmwux4oOEggrQXBhyVYXnxv73LEID9tmpt0DDsvMfDJR9qBaqw4J44zGhnhs/MMiKUUjE2ddP0GW4jeWc8lST+cFfyCQmsNCgkguRlD8QAAAA==",
+      "issue": null,
+      "added": "2026-12-04T21:33:49.643Z"
     },
     {
       "id": "2025-10-01-hi-act-all-hands-meeting",
@@ -111,5 +139,5 @@
       "added": "2026-12-04T21:33:50.799Z"
     }
   ],
-  "updated": "2026-12-04T21:33:50.798Z"
+  "updated": "2026-12-04T21:45:02.237Z"
 }
