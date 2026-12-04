@@ -1,0 +1,10 @@
+{
+  "name": "activity-gallery-automation",
+  "private": true,
+  "type": "module",
+  "description": "Turns '[Gallery]' issues into optimised slides for activities/",
+  "dependencies": {
+    "exif-reader": "^2.0.1",
+    "sharp": "^0.33.5"
+  }
+}

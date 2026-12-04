@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "id": "2026-12-04-hands-on-workshop-8a816c",
+      "event": "Hands-on workshop",
+      "date": "2023-07-22",
+      "caption": "",
+      "src": "images/2026-12-04-hands-on-workshop-8a816c.webp",
+      "srcSmall": "images/2026-12-04-hands-on-workshop-8a816c-sm.webp",
+      "width": 720,
+      "height": 752,
+      "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBQCdASoXABgAPu1uqlGppiOiqAqpMB2JZQC7AA0VCIWJq8aLrnTuC8iaGm96mgc18AD+uf29ZprNUWmLKDcNxoD4Njoj2SDzeb9Y62qiKiTJ+E0Djk3YFDArXESgsBqNHoWzDn3+7puN9cuyzzvTX95GQ1qGzrfidlqBskeryw1HxFEgSIuUc+2bZj6Fbc5SKdpwD9U/Dc/tqgAAAA==",
+      "issue": null,
+      "added": "2026-12-04T20:38:44.662Z"
+    },
+    {
+      "id": "2026-12-04-award-ceremony-ba108b",
+      "event": "Award ceremony",
+      "date": "2023-06-30",
+      "caption": "",
+      "src": "images/2026-12-04-award-ceremony-ba108b.webp",
+      "srcSmall": "images/2026-12-04-award-ceremony-ba108b-sm.webp",
+      "width": 1025,
+      "height": 813,
+      "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwBACdASoYABMAPu1gqk2ppSQiMBgMATAdiWQAnTMvwWSw49PVPbgg4jRchLI4SlAA6OrIiQz3vcribWFygyEiHYd4+Zr1qlKY9SSLpMqXh3gx0WCcKPRGKDOBR7dZSqeM5wqZ7y/e726xzUwKW5abrHT4oOoAlham1OcjvVxJ0BgEDSALimHgAAA=",
+      "issue": null,
+      "added": "2026-12-04T20:38:44.515Z"
+    },
+    {
+      "id": "2026-12-04-award-ceremony-313d71",
+      "event": "Award ceremony",
+      "date": "2023-06-30",
+      "caption": "",
+      "src": "images/2026-12-04-award-ceremony-313d71.webp",
+      "srcSmall": "images/2026-12-04-award-ceremony-313d71-sm.webp",
+      "width": 1080,
+      "height": 959,
+      "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBQCdASoYABUAPu1kq0+ppSOiMBgIATAdiWIArC/AgKf30C783D/QWqs5JKN0LLod4AD+nvlEqXJBinZ6tfqDkvg8QjADbUOlUpzqQi2jH6RRo6dmjKiMIFdDb+Ujoujqa8xW0u2oPsZ956RDnLtwo9eRKau/Ds59RCLtnz0MRhUs01Pyy9JvhaWPkTJX4rpvOqLvNk1YHoxVnkQAAA==",
+      "issue": null,
+      "added": "2026-12-04T20:38:44.294Z"
+    },
+    {
+      "id": "2026-12-04-industry-visit-2ee140",
+      "event": "Industry visit",
+      "date": "2023-06-30",
+      "caption": "",
+      "src": "images/2026-12-04-industry-visit-2ee140.webp",
+      "srcSmall": "images/2026-12-04-industry-visit-2ee140-sm.webp",
+      "width": 1830,
+      "height": 1458,
+      "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBQCdASoYABMAPu1iqU2ppaOiMBgMATAdiWMAtsgPl6V3+kxJu/HVG1+aUty6TcTL4AD3ZDojtY2k7Li952jeoARhbdg+67v7XNfefcusrmgi/DahYtkDXNM8UDosJNPiCEPohX/Gn4m5f1XGHjU9ZFQqDHDHdV8kBJnewRoSB4vfRs4X0AAA",
+      "issue": null,
+      "added": "2026-12-04T20:38:44.022Z"
+    }
+  ],
+  "updated": "2026-12-04T20:38:45.981Z"
+}

@@ -1,0 +1,90 @@
+name: Activity gallery
+
+# Open an issue with the "Add activity photo" form  -> photo is optimised and added to the slider.
+# Edit the issue, then close + reopen it            -> the slide is redone with the new details.
+# Comment "/remove" on the issue                    -> its photo(s) are taken off the slider.
+on:
+  issues:
+    types: [opened, reopened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+# One update at a time, so two photos sent close together can't overwrite each other.
+concurrency:
+  group: activity-gallery
+  cancel-in-progress: false
+
+jobs:
+  update-gallery:
+    # Only you (or collaborators with write access) can change the gallery.
+    if: >-
+      startsWith(github.event.issue.title, '[Gallery]') &&
+      !github.event.issue.pull_request &&
+      (
+        (github.event_name == 'issues' &&
+          contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)) ||
+        (github.event_name == 'issue_comment' &&
+          startsWith(github.event.comment.body, '/remove') &&
+          contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association))
+      )
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE: ${{ github.event.issue.number }}
+      MODE: ${{ github.event_name == 'issue_comment' && 'remove' || 'add' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install image tools
+        working-directory: .github/gallery
+        run: npm install --no-audit --no-fund --loglevel=error
+
+      - name: Process photo
+        run: node .github/gallery/add-photo.mjs "$MODE"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit to the site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add -A activities
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+            exit 0
+          fi
+          git commit -m "Activity gallery: $MODE photo(s) from #$ISSUE"
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Ask GitHub Pages to republish
+        continue-on-error: true
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+
+      - name: Report back on the issue
+        run: |
+          gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/gallery-comment.md"
+          if [ "$MODE" = "add" ]; then
+            gh issue close "$ISSUE" --repo "$GITHUB_REPOSITORY" --reason completed
+          fi
+
+      - name: Explain what went wrong
+        if: failure()
+        run: |
+          if [ -f "$RUNNER_TEMP/gallery-comment.md" ]; then
+            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/gallery-comment.md"
+          else
+            gh issue comment "$ISSUE" --repo "$GITHUB_REPOSITORY" --body "⚠️ Something went wrong while updating the gallery. See the run log: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi
